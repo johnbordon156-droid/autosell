@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-TOKEN = os.getenv("DISCORD_TOKEN")
+TOKEN = os.getenv("MTUwMTY2ODkyMTkzNjE4NzQwMw.GcG0sc.JzxoAXR3s6M2W77KMulV3hRww0MxSG9b2WsXYE")
 NOWPAYMENTS_API_KEY = os.getenv("NOWPAYMENTS_API_KEY")
 YOUR_MC_ACCOUNT = os.getenv("MC_ACCOUNT_NAME", "YourIGN")  # Your in-game account they pay
 PRICE_PER_BILLION = float(os.getenv("PRICE_PER_BILLION", "38"))  # $ per billion
@@ -278,4 +278,4 @@ async def on_ready():
     print(f"✅ Logged in as {bot.user} | Commands synced")
 
 
-bot.run(TOKEN)
+bot.run(MTUwMTY2ODkyMTkzNjE4NzQwMw.GcG0sc.JzxoAXR3s6M2W77KMulV3hRww0MxSG9b2WsXYE)
